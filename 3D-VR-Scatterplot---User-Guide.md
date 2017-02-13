@@ -1,6 +1,6 @@
 ### Introduction
 
-This tool allows users to create web-based VR-enabled data visualiztions by dragging and dropping JSON datasets into the browser window. It is both an end user visualzation tool and an example implementation of the [a-scatterplot](https://github.com/zcanter/aframe-scatterplot) AFrame VR component. 
+This tool allows users to create web-based VR-enabled data visualizations by dragging and dropping JSON datasets into the browser window. It is both an end user visualization tool and an example implementation of the [a-scatterplot](https://github.com/zcanter/aframe-scatterplot) AFrame VR component. 
 
 It is important to note that if you intend to use the VR capabilities of this tool, you need to have a browser that implements the experimental WebVR JavaScript API. Check [here](https://webvr.info/) for information on how to get a WebVR enabled browser.
 
@@ -55,7 +55,7 @@ Example (Sea Surface Temperature 1km resolution):
 
 *How can I format my data in this way?*
 
-The easiest way to do this is to get a CSV of your dataset and use the online CSV to JSON conversion tool [convertcsv](http://www.convertcsv.com/csv-to-json.htm). If you are a programmer you can use your favorite language to do so as well. Most popular programming languages have JSON writing capabilites of some sort.
+The easiest way to do this is to get a CSV of your dataset and use the online CSV to JSON conversion tool [convertcsv](http://www.convertcsv.com/csv-to-json.htm). If you are a programmer you can use your favorite language to do so as well. Most popular programming languages have JSON writing capabilities of some sort.
 
 *How can I get a CSV export of my data?*
 
@@ -75,7 +75,7 @@ We have experimented with over 5 million data points with no problems.
 
 *Do I need to normalize or scale my values?*
 
-No, the a-scatterplot component will do that for you programmatically. It is totally fine for you to leave the values at thier original readings.
+No, the a-scatterplot component will do that for you programmatically. It is totally fine for you to leave the values at their original readings.
 
 *Where can I find example data?*
 
@@ -91,7 +91,7 @@ Example datasets can be found [here](https://github.com/zcanter/aframe-scatterpl
 | z | lon | Z dimension from field name | undefined |
 | val | val | Color mapped dimension from field name | undefined |
 | colorpreset | jet | Name of the color map preset | jet |
-| fillval | -32768, 4506 | Number (or numbers) representing fill values/ignored values seperated by comma | none |
+| fillval | -32768, 4506 | Number (or numbers) representing fill values/ignored values separated by comma | none |
 | relationship | xz | Dimensions that share units of measurements | none |
 | pointSize | 3.5 | Size of the rendered data point | 1 |
 
